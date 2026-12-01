@@ -230,7 +230,7 @@ function App() {
     }
 
     setStatus("loading");
-    loadGames();
+    void loadGames();
     return () => {
       cancelled = true;
     };
